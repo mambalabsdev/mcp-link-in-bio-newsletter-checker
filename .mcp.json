@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-link-in-bio-newsletter-checker"
+        "@mambalabsdev/mcp-link-in-bio-newsletter-checker@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
