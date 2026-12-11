@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Link in Bio Scraper and Newsletter Detector](https://apify.com/mambalabs/link-in-bio-newsletter-checker) actor on Apify.
 
+![Link in Bio Scraper and Newsletter Detector output sample](docs/screenshots/link-in-bio-newsletter-checker.png)
+
 Creator handles or link in bio URLs in, a newsletter verdict and contact details out.
 
 ## Install
