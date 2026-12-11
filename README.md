@@ -34,7 +34,7 @@ Get an Apify token at [console.apify.com/account/integrations](https://console.a
 
 ### `check_link_in_bio_and_newsletter`
 
-Follow a creator bio link and report the newsletter, what they sell, and the contact emails.
+Follow a creator bio link and report the newsletter, what they sell (with a one line `offers_summary`), and the contact emails.
 
 | Input | Type | Required | Description |
 | --- | --- | --- | --- |
