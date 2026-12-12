@@ -1,7 +1,7 @@
 {
   "name": "mamba-link-in-bio-newsletter-checker",
   "displayName": "Link in Bio Scraper and Newsletter Detector",
-  "version": "1.2.1",
+  "version": "1.2.3",
   "description": "Follow a creator bio link and report the newsletter, what they sell, and the contact emails.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-link-in-bio-newsletter-checker@1.2.1"
+        "@mambalabsdev/mcp-link-in-bio-newsletter-checker@1.2.3"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
